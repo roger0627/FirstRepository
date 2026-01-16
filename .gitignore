@@ -1,0 +1,25 @@
+# 蘋果的
+.DS_Store
+
+#node模組與webpack打包出口,都不需要上傳
+node_modules/
+dist/
+
+
+#日誌
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+mock
+
+# Editor directories and files
+.idea
+
+# vscode編輯器設定分為使用者與工作區,當我們套用了工作區設定 就會出現.vscode資料夾來儲存JSON設定黨
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
